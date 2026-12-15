@@ -11,6 +11,8 @@
 #define INDIRIZZO_CARTE_OSTACOLI "file_utili/ostacoli.txt"
 #define INDIRIZZO_PERSONAGGI "file_utili/personaggi.txt"
 
+#define CHAR_MAX 32
+
 #define TASTO_1 1
 #define TASTO_2 2
 #define TASTO_0 0
