@@ -1,0 +1,38 @@
+# --- Build CMake / CLion ---
+cmake-build-*/
+build/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+compile_commands.json
+Testing/
+
+# --- File compilati ---
+*.o
+*.obj
+*.exe
+*.out
+*.a
+*.so
+*.dll
+*.dSYM/
+happy_little_students
+Progetto_Finale
+
+# --- IDE ed editor ---
+.idea/
+.vscode/
+*.swp
+*~
+
+# --- Sistema operativo ---
+.DS_Store
+Thumbs.db
+
+# --- File generati dal gioco ---
+log.txt
+
+# Salvataggi: ignora i .sav ma mantieni la cartella (serve al gioco)
+salvataggi/*
+!salvataggi/.gitkeep
